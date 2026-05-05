@@ -150,6 +150,7 @@ Most work is biomedical. Generalisation to CS, NLP, social science, and interdis
 | **Embeddings** | `sentence-transformers ≥ 3.0` | `all-MiniLM-L6-v2` (384-dim, local CPU) |
 | **LLM** | `groq` via `requests` | `llama-3.3-70b-versatile` (Groq cloud, **free**, 12K TPM) |
 | **Vector operations** | `numpy ≥ 1.26` | In-memory cosine similarity and MMR |
+| **Environment** | `python-dotenv ≥ 1.0` | Secure API key management via `.env` files |
 | **Terminal UI** | `rich ≥ 13.0` | Colour panels, tables, progress bars |
 
 ### System Parameters

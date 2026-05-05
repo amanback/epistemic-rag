@@ -438,12 +438,14 @@ cd /Users/amanbacker/Documents/nlp/epistemic-rag-py
 # → https://console.groq.com → API Keys → Create
 # Key starts with gsk_...
 
-# Step 2: Set key and run
-export GROQ_API_KEY=gsk_your_key_here
-python main.py --pdf your_paper.pdf
+# Step 2: Create a .env file and add your key
+echo "GROQ_API_KEY=gsk_your_key_here" > .env
 
-# Or pass it directly:
-python main.py --pdf your_paper.pdf --token gsk_your_key_here
+# Step 3: Install dependencies (if not already done)
+pip install pypdf sentence-transformers requests numpy rich python-dotenv
+
+# Step 4: Run the pipeline
+python main.py --pdf your_paper.pdf
 
 # Multiple PDFs:
 python main.py --pdf paper1.pdf paper2.pdf
